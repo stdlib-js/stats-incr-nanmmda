@@ -65,6 +65,11 @@ where `f_i` is the forecast value, `a_i` is the actual value, `sgn(x)` is the [s
 ## Usage
 
 ```javascript
+import incrnanmmda from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmda@esm/index.mjs';
+```
+The previous example will load the latest bundled code from the esm branch. Alternatively, you may load a specific version by loading the file from one of the [tagged bundles](https://github.com/stdlib-js/stats-incr-nanmmda/tags). For example,
+
+```javascript
 import incrnanmmda from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmda@v0.0.0-esm/index.mjs';
 ```
 
@@ -145,7 +150,7 @@ m = accumulator();
 
 import bernoulli from 'https://cdn.jsdelivr.net/gh/stdlib-js/random-base-bernoulli@esm/index.mjs';
 import randu from 'https://cdn.jsdelivr.net/gh/stdlib-js/random-base-randu@esm/index.mjs';
-import incrnanmmda from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmda@v0.0.0-esm/index.mjs';
+import incrnanmmda from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmda@esm/index.mjs';
 
 var accumulator;
 var v1;
