@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-30)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`38dfcb7`](https://github.com/stdlib-js/stdlib/commit/38dfcb7a4e4006cf6fb71dd2197cf5613c7020b6) - **chore:** clean-up [(#13602)](https://github.com/stdlib-js/stdlib/pull/13602) _(by Philipp Burckhardt, Athan Reines)_
 -   [`cbbcb67`](https://github.com/stdlib-js/stdlib/commit/cbbcb67560998037c5a9d0d032c45c1e0effc1d4) - **test:** migrate `stats/incr/nanmmda` to ULP-based assertions [(#15131)](https://github.com/stdlib-js/stdlib/pull/15131) _(by Athan Reines)_
 -   [`c568729`](https://github.com/stdlib-js/stdlib/commit/c568729af2a4908e564647f15cadccc8ad62f59b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`a1d379b`](https://github.com/stdlib-js/stdlib/commit/a1d379b12e1bf2bc546f670ab522cacf92fc1682) - **docs:** update related packages sections [(#14735)](https://github.com/stdlib-js/stdlib/pull/14735) _(by stdlib-bot)_

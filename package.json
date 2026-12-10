@@ -1,7 +1,7 @@
 {
   "name": "@stdlib/stats-incr-nanmmda",
   "version": "0.0.0",
-  "description": "Compute a moving mean directional accuracy (MDA) incrementally, ignoring `NaN` values.",
+  "description": "Compute a moving mean directional accuracy (MDA) incrementally, ignoring NaN values.",
   "license": "Apache-2.0",
   "author": {
     "name": "The Stdlib Authors",
@@ -39,7 +39,7 @@
   "dependencies": {
     "@stdlib/math-base-assert-is-nan": "^0.2.3",
     "@stdlib/stats-incr-mmda": "^0.2.3",
-    "@stdlib/types": "^0.5.1"
+    "@stdlib/types": "^0.6.0"
   },
   "devDependencies": {
     "@stdlib/assert-is-almost-same-value": "^0.1.1",
