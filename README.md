@@ -65,6 +65,11 @@ where `f_i` is the forecast value, `a_i` is the actual value, `sgn(x)` is the [s
 ## Usage
 
 ```javascript
+import incrnanmmda from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmda@deno/mod.js';
+```
+The previous example will load the latest bundled code from the deno branch. Alternatively, you may load a specific version by loading the file from one of the [tagged bundles](https://github.com/stdlib-js/stats-incr-nanmmda/tags). For example,
+
+```javascript
 import incrnanmmda from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmda@v0.0.0-deno/mod.js';
 ```
 
@@ -140,7 +145,7 @@ m = accumulator();
 ```javascript
 import bernoulli from 'https://cdn.jsdelivr.net/gh/stdlib-js/random-base-bernoulli@deno/mod.js';
 import randu from 'https://cdn.jsdelivr.net/gh/stdlib-js/random-base-randu@deno/mod.js';
-import incrnanmmda from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmda@v0.0.0-deno/mod.js';
+import incrnanmmda from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmda@deno/mod.js';
 
 var accumulator;
 var v1;
